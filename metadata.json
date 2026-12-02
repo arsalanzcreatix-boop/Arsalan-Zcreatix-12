@@ -1,0 +1,6 @@
+{
+  "name": "The Nature's Store",
+  "description": "100% pure cold-pressed botanical hair oils, herbal teas, essential oils, and organic wellness care across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
